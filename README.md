@@ -8,6 +8,5 @@ Here, we train a VAE to generate new data points from a mock "circle" dataset, a
 ### How to run code
 
 1. Install [uv](https://docs.astral.sh/uv/getting-started/installation/)
-2. If on Nvidia cards, run `uv sync --frozen`
-3. Otherwise, delete `uv.lock` and run `uv sync`
-4. Hit `Run All` in `main.ipynb` after selecting the virtual env in `.venv` that was created in root directory
+2. Run `uv sync --frozen`
+3. Hit `Run All` in `main.ipynb` after selecting the virtual env in `.venv` that was created in root directory
